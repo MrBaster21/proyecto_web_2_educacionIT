@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="widht=device-width initial-scale=1.0">
+        <title>Contáctanos</title>
+        <link rel="stylesheet" href="CSS/estilos_contacto.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div class="contenedor_navegador">
+                    <img class="logo_empresa_blanco" src="Imagenes/logo_empresa_blanco.svg" alt="logo_empresa_blanco">
+                    <a class="link_retorno_home" href="index.html">HOME</a>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="mensajes_intro">
+                <p>¿Querés que nos contactemos con vos?</p>
+                <p>Dejanos tu consulta:</p>
+            </div>
+            <section>
+                <div class="formulario">
+                    <form action="php/codigo.php" method="POST">
+                        <label class="titulos_entradas" for="nombre_apellido">Nombre completo <strong class="obligatorio">*</strong></label>
+                        <br>
+                        <input class="cajas_entradas" id="nombre_apellido" type="text" 
+                                name="nombre_apellido" required>
+                        <br>
+                        <label class="titulos_entradas" for="nombre_email">Email <strong class="obligatorio">*</strong></label>
+                        <br>
+                        <input class="cajas_entradas" id="nombre_email" type="email" 
+                                name="nombre_email" required>
+                        <br>
+                        <label class="titulos_entradas" for="comentario">Comentario <strong class="obligatorio">*</strong></label>
+                        <br>
+                        <textarea class="caja_de_texto" id="comentario" type="text" name="comentario" required>
+                        </textarea>
+                        <br>
+                        <button class="boton_resetear" type="reset">Resetear</button>
+                        <button class="boton_enviar" type="submit">Enviar</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </body>
+</html> 

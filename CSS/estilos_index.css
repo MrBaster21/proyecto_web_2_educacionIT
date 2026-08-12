@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/*font-family: "Roboto Slab", serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/*font-family: "Roboto", sans-serif; */
+
+body {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.navegador {
+    display: flex;
+    align-items: center;
+}
+
+.borde_superior {
+    height: 25px;
+    width: 100%;
+    background-color: #3756f3;
+    margin-bottom: 30px;
+}
+
+.logo_wh_navegador {
+    width: 115px;
+    height: auto;
+    margin-left: 50px;
+    margin-right: 45px;
+}
+
+/*Configuración de botones*/
+
+.boton_navegador {
+    margin: 25px;
+    margin-right: 45px;
+    
+}
+
+.boton_navegador:link {
+    color: #04146c;
+    text-decoration: none;
+    font-size: 24px;
+    font-family: "Roboto", sans-serif;
+}
+
+
+.boton_navegador:active {
+    color: #04146c;
+    font-weight: 700;
+}
+
+.boton_navegador:hover {
+    font-weight: 700;
+}
+
+.boton_navegador:visited {
+    color: #04146c;
+}
+
+/*--------------*/
+
+.texto_uno_intro, .texto_dos_intro {
+    text-align: center;
+}
+
+.texto_uno_intro {
+    font-family: "Roboto Slab", serif;
+    font-size: 96px;
+    color: #3756f3;
+    margin-bottom: 30px;
+}
+
+.texto_dos_intro {
+    font-family: "Roboto", sans-serif;
+    font-size: 35px;
+    font-weight: 400;
+    color: #04146c;
+}
+
+.imagen_cohete {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pie_de_pagina {
+    background-color: #3756f3;
+    height: 85px;
+    margin-top: 0;
+}
+
+.logo_empresa_blanco {
+    height: 45px;
+    width: auto;
+    margin: 15px 15px;
+}
+
+.contenedor_mas_info {
+    display: flex;
+    margin-top: 15px;
+    align-items: flex-end;
+}
+
+.imagen_mas_info {
+    height: 550px;
+    width: auto;
+    padding: 0;
+    margin-bottom: -41px;
+    /*outline: 2px solid red; -> Se comprueba a ver si la imagen contiene borde blanco abajo o no*/
+}
+
+.titulo_pie, .subtitulos_pie, .parrafos_pie {
+    color: #04146c;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.titulo_pie, .subtitulos_pie {
+    font-family: "Roboto Slab", serif;
+    font-weight: 700;
+}
+
+.titulo_pie {
+    font-size: 30px;
+}
+
+.subtitulos_pie, .parrafos_pie{
+    font-size: 20px;
+}
+
+.parrafos_pie {
+    font-family: "Roboto", sans-serif;
+}

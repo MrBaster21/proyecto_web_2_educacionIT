@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/*font-family: "Roboto Slab", serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/*font-family: "Roboto", sans-serif; */
+
+body {
+    background-image: url(../Imagenes/imagen_cohete_formulario\ -\ copia.png);
+    margin: 0;
+}
+
+.contenedor_navegador {
+    display: flex;
+    align-items: center;
+    margin: 15px;
+}
+
+.logo_empresa_blanco {
+    height: 75px;
+    width: auto;
+    margin-left: 65px;
+}
+
+.link_retorno_home {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-family: "Roboto", sans-serif;
+    margin-left: 60px;
+}
+
+
+.link_retorno_home:active {
+    color: #fff;
+    font-weight: 700;
+}
+
+.link_retorno_home:hover {
+    font-weight: 700;
+}
+
+.link_retorno_home:visited {
+    color: #fff;
+}
+
+.mensajes_intro {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 5px;
+    font-weight: 700;
+    font-family: "Roboto Slab", serif;
+    font-size: 30px;
+    color: #04146c;
+    background-color: #f0f8ffb6;
+    padding: 1px;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+}
+
+.formulario {
+    background-color: #f0f8ffb6;
+    width: fit-content;
+    padding: 25px;
+    margin-top: 5x;
+    border: 5px solid #04146c;
+}
+
+.titulos_entradas {
+    font-weight: 700;
+    font-family: "Roboto Slab", serif;
+    font-size: 23px;
+    color: #04146c;
+    cursor: pointer;
+}
+
+.titulos_entradas .obligatorio {
+    color: #f00;
+}
+
+.cajas_entradas, .caja_de_texto {
+    margin-top: 5px;
+    margin-bottom: 18px;
+    padding: 8px;
+    width: 250px;
+    border: 2px solid #04146c;
+}
+.cajas_entradas:focus, .caja_de_texto:focus {
+    outline: 3px solid #04146c; 
+    
+}
+
+.caja_de_texto {
+    resize: none;
+    height: 50px; 
+}
+
+.boton_resetear, .boton_enviar {
+    font-family: "Roboto Slab", serif;
+    font-weight: 700;
+    font-size: 18px;
+    cursor: pointer;
+    color: #fff;
+    margin-right: 7px;
+    border: none;
+    border-radius: 4px;
+    padding: 7px;
+    width: 110px;
+}
+
+.boton_resetear {
+    background-color: #f98500;
+}
+
+.boton_resetear:hover {
+    background-color: #e87c00;
+}
+
+.boton_enviar {
+    background-color: #2c00cc;
+}
+
+.boton_enviar:hover {
+    background-color: #2600ad;
+}
+
+
+
+
+
